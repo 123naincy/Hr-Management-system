@@ -1,0 +1,7 @@
+const router = require("express").Router();
+
+router.get("/", (req, res) => {
+  res.status(501).json({ message: "Users API pending" });
+});
+
+module.exports = router;
